@@ -10,10 +10,10 @@ AI로 개발하면서 찾아본 흐름과, 프로젝트에서 부딪힌 개발 �
 |---|---|
 | [2026년 흐름](ai/trends-2026.md) | 올해 나온 보고서와 설문, 표준 변화를 날짜와 출처로 정리 |
 | [컨텍스트 엔지니어링](ai/context-engineering.md) | 에이전트에게 무엇을 읽히고 무엇을 빼는가 |
-| [하네스 엔지니어링](ai/harness-engineering.md) | 부탁이 아니라 장치로 막는 법. 훅, 테스트, 권한 |
+| [하네스 엔지니어링](ai/harness-engineering.md) | 에이전트가 규칙을 어길 때 훅, 테스트, 권한으로 막기 |
 | [계획과 TDD](ai/plan-and-tdd.md) | 스펙을 어디까지 쓰고, 테스트를 왜 먼저 쓰는가 |
-| [여러 에이전트로 일하기](ai/multi-agent.md) | 나눌 때 얻는 것과 드는 비용, 교차 리뷰로 찾은 버그 |
-| [MCP와 Skills](ai/mcp-and-skills.md) | 둘이 푸는 문제가 어떻게 다른가 |
+| [여러 에이전트로 일하기](ai/multi-agent.md) | 토큰 비용과 교차 리뷰로 찾은 버그 |
+| [MCP와 Skills](ai/mcp-and-skills.md) | 둘의 차이와 7월 MCP 규격 변경 |
 
 ## 프로젝트에서 배운 것
 
