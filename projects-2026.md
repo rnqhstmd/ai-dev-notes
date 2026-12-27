@@ -63,4 +63,4 @@ focus-mate에서 정류장의 방면과 위치를 미리 보고 출발지를 고
 
 ## 12월
 
-뚝딱을 v4.1로 바꾸면서 단계별 절차 대신 목표, 제약, 완료 기준만 남겼습니다. 디자인 플러그인 [zhuzh](https://github.com/rnqhstmd/zhuzh)를 공개했고, 이 노트를 정리했습니다.
+뚝딱을 v4.1로 바꾸면서 단계별 절차 대신 목표, 제약, 완료 기준만 남겼습니다. 왜 그랬는지는 [따로 적었습니다](ai/from-steps-to-goals.md). 디자인 플러그인 [zhuzh](https://github.com/rnqhstmd/zhuzh)를 공개했고, 이 노트를 정리했습니다.
