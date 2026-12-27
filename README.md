@@ -27,6 +27,8 @@ AI로 개발하면서 찾아본 흐름과, 프로젝트에서 부딪힌 개발 �
 |---|---|
 | [컨텍스트 엔지니어링](ai/context-engineering.md) | 에이전트에게 무엇을 읽히고 무엇을 빼는가 |
 | [하네스 엔지니어링](ai/harness-engineering.md) | 에이전트가 규칙을 어길 때 훅, 테스트, 권한으로 막기 |
+| [루프 엔지니어링](ai/loop-engineering.md) | 에이전트를 반복해서 돌릴 때 언제 멈출지 정하기 |
+| [그래프 엔지니어링](ai/graph-engineering.md) | 루프 다음으로 나온 말. 여러 에이전트가 일을 나누는 구조 |
 | [계획과 TDD](ai/plan-and-tdd.md) | 스펙을 어디까지 쓰고, 테스트를 왜 먼저 쓰는가 |
 | [여러 에이전트로 일하기](ai/multi-agent.md) | 토큰 비용과 교차 리뷰로 찾은 버그 |
 | [MCP와 Skills](ai/mcp-and-skills.md) | 둘의 차이와 7월 MCP 규격 변경 |
