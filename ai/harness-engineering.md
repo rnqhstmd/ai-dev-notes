@@ -26,6 +26,8 @@
 
 그래서 훅을 고치면 막아야 할 명령과 통과해야 할 명령을 둘 다 돌려 봅니다.
 
+에이전트를 반복해서 돌리는 이야기는 [루프 엔지니어링](loop-engineering.md)에 이어집니다.
+
 ## 출처
 
 1. [Harness engineering for coding agent users](https://martinfowler.com/articles/exploring-gen-ai/harness-engineering.html), Thoughtworks, 2026-04-02. 표의 예시는 직접 채웠습니다.
